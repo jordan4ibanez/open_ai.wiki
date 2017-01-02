@@ -201,3 +201,47 @@ Water mobs require variables to be set so they function correctly.
 `spawn_node  = "default:water_source",`
 
 ***
+
+# **User Defined Functions**
+
+***
+
+Users can define custom functions that the mob will execute.
+
+
+**Standard entity functions**
+
+`on_step = function(self,dtime)`
+
+`end,`
+
+`on_activate = function(self, staticdata, dtime_s)`
+
+`end,`
+
+`on_punch = function(self, puncher, time_from_last_punch, tool_capabilities, dir)`
+
+`end,`
+
+`on_rightclick = function(self, clicker)`
+
+`end,`
+
+
+
+**Executed when the mob gets hurt.**
+
+`on_hurt = function(self,hp_change)`
+
+`end,`
+
+**Executed when the mob jumps.**
+
+`on_jump = function(self,dtime)`
+
+`end,`
+
+`on_die = function(self, puncher, time_from_last_punch, tool_capabilities, dir)`
+
+`end,`
+
