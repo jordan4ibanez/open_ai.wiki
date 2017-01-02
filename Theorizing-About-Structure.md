@@ -51,5 +51,5 @@ There are many ways to go about implementing features and functions into the api
 * The mob should create a virtual render of the structure using entities which take the shape of the nodes it will place.
 * The mob should start from the ground and clear away all nodes it needs to to prepare the area for building.
 * The mob should start from the ground and build the structure up.
-* When the building is built, it should work as a mob spawner to spawn other mobs of the same type.
+* When the building is built, it should work as a mob spawner to spawn other mobs defined in it's internal table defined in the api.
 * The spawned mobs should repeat the process to create villages.
