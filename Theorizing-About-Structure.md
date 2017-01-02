@@ -1,0 +1,1 @@
+# On this page I'll put ideas about how to structure functions and features
