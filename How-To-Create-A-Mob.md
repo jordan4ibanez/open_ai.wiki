@@ -106,7 +106,7 @@ As you can see you do not need to include the mod name, as it will automatically
 
 ***
 
-**Third, the behavior variables**
+# **Third, the behavior variables**
 
 ***
 
