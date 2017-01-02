@@ -40,6 +40,17 @@ As you can see you do not need to include the mod name, as it will automatically
 
 `},`
 
+**For jump only mobs the animation table will look like this:**
+```
+animation = {
+	speed_normal = 60,
+	stand_start = 10,
+	stand_end = 50,
+	jump_start = 70,
+	jump_end = 95,
+},
+```
+
 **The direction the mob's mesh faces in. If your mob is facing sideways or backwards, try tweaking this setting in 90 degree intervals.**
 
 `automatic_face_movement_dir = 90,`
