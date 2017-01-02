@@ -33,4 +33,23 @@ There are many ways to go about implementing features and functions into the api
 * If using ladder mobs should climb the ladder and continue the steps above when trying to reach player.
 * If player is completely unreachable, mobs should go back to randomly doing what they do, until player enters node that is reachable 
 
- 
+***
+
+**Classes**
+
+***
+* Each class should do a specific thing, jumping, attacking, animation, particles, sounds, and should be neatly structured to be readable and efficient.
+
+***
+
+**Builder Mobs**
+
+***
+* A builder mob (IE a villager) should go to the center of the structure it's about to build.
+* It should load the structure schematic into memory.
+* The mob should check to make sure it is not overwriting another mob's structure.
+* The mob should create a virtual render of the structure using entities which take the shape of the nodes it will place.
+* The mob should start from the ground and clear away all nodes it needs to to prepare the area for building.
+* The mob should start from the ground and build the structure up.
+* When the building is built, it should work as a mob spawner to spawn other mobs of the same type.
+* The spawned mobs should repeat the process to create villages.
