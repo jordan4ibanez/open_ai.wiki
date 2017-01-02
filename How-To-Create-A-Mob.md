@@ -14,7 +14,7 @@ As you can see you do not need to include the mod name, as it will automatically
 ***
 
 
-# **Next let's set some aesthetic variables:**
+# **Second let's set some aesthetic variables:**
 
 **The visual can be "cube"/"sprite"/"upright_sprite"/"mesh"/"wielditem", whatever you'd like. But we'll use mesh for this example.**
 
@@ -58,7 +58,7 @@ As you can see you do not need to include the mod name, as it will automatically
 
 ***
 
-# **Next, let's add some physical variables**
+# **Third, let's add some physical variables**
 
 **The collisionbox of the mob, try to center your mob in it as best as you can for the best mob possible! Keep the width equal and negative in the first two, and positive in the last two.**
 
@@ -106,7 +106,7 @@ As you can see you do not need to include the mod name, as it will automatically
 
 ***
 
-# **Third, the behavior variables**
+# **Fourth, the behavior variables**
 
 ***
 
