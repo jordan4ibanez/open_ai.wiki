@@ -8,6 +8,29 @@ There are many ways to go about implementing features and functions into the api
 
 ***
 
-*  A hostile mob will have to find a player or mob in the area to attack.
+* A hostile mob will have to find a player or mob in the area to attack.
+* The mob will check to see if direct line of sight is true.
+* If false the mob will have to path find until direct line of sight is true.
+* If true the mob will stupidly walk towards the player.
+* When stupidly walking towards the player the mob will have to open a voxel manip around it, to see if the node it is about to walk into is more than a 3 node drop.
+* If it is more than a 3 node drop then the mob will have to pathfind around it until going directly to the player is possible without falling down.
+* If the mob makes it to 2 nodes of the player then it will initialize counting down it's punch timer.
+* A mob will punch the player doing X amount of damage.
+* A mob will repeat whatever step it needs to to keep attacking player.
+
+
+***
+
+**Pathfinding**
+
+***
+
+* Pathfinding should be a class internally stored in each mob.
+* Pathfinding should be utilized to find the shortest distance to the player.
+* If direct line of sight is true then try to stupidly walk directly to the player.
+* When stupidly walking towards the player the mob will have to open a voxel manip around it, to see if the node it is about to walk into is more than a 3 node drop.
+* The mob should have an api variable which tells it if it can use a ladder to get to the player if in area.
+* If using ladder mobs should climb the ladder and continue the steps above when trying to reach player.
+* If player is completely unreachable, mobs should go back to randomly doing what they do, until player enters node that is reachable 
 
  
