@@ -177,3 +177,24 @@ Mobs that are rideable use special functions for riding and the mob chair. The c
 `chair_textures = {"equine2-saddle.png"},`
 
 ***
+
+# **Water Mobs**
+
+***
+
+Water mobs require variables to be set so they function correctly.
+
+**If a mob is a water mob.**
+`liquid_mob = true,`
+
+**Set these three to false and there won't be any problems with your mob!**
+
+`leash       = false,`
+`rides_cart  = false,`
+`hostile     = false,`
+
+**If a mob is a water mob then it will spawn inside of this node instead of on top of it**
+
+`spawn_node  = "default:water_source",`
+
+***
