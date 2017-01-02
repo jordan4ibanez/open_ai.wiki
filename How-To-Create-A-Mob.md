@@ -20,15 +20,15 @@ As you can see you do not need to include the mod name, as it will automatically
 
 `visual = "mesh",`
 
-**This is where you define the mesh you created.**
+**Where you define the mesh you created.**
 
 `mesh = "creeper.b3d",`
 
-**The textures too.**
+**Where you define the textures.**
 
 `textures = {"creeper.png"},`
 
-**This is the animation table. You put the key frames of the animations you created for your mob here. For now there is only the walk_start and walk_end. The speed is the speed that the mesh plays at when the mob walks around.**
+**The animation table. You put the key frames of the animations you created for your mob here. For now there is only the walk_start and walk_end. The speed is the speed that the mesh plays at when the mob walks around.**
 
 `animation = {`
 
@@ -40,15 +40,15 @@ As you can see you do not need to include the mod name, as it will automatically
 
 `},`
 
-**This is the direction the mob's mesh faces in. If your mob is facing sideways or backwards, try tweaking this setting in 90 degree intervals.**
+**The direction the mob's mesh faces in. If your mob is facing sideways or backwards, try tweaking this setting in 90 degree intervals.**
 
 `automatic_face_movement_dir = 90,`
 
-**This defines whether or not the mob makes footstep sounds when moving around**
+**Whether or not the mob makes footstep sounds when moving around**
 
 `makes_footstep_sound = true, `
 
-**Defines the scale of the mesh model. X is width, Y is height**
+**The scale of the mesh model. X is width, Y is height**
 
 `visual_size = {x=2,y=2},`
 
@@ -57,27 +57,27 @@ As you can see you do not need to include the mod name, as it will automatically
 
 # **Next, let's add some physical variables**
 
-**This is the collisionbox of the mob, try to center your mob in it as best as you can for the best mob possible!**
+**The collisionbox of the mob, try to center your mob in it as best as you can for the best mob possible!**
 
 `collisionbox = {-0.4, -0.0, -0.4, 0.4, 1.0, 0.4},
 
-**This defines if a mob collides with the terrain. Setting this to false is useful for ghosts or entities similar.**
+**If a mob collides with the terrain. Setting this to false is useful for ghosts or entities similar.**
 
 `physical = true,`
 
-**This is how high a mob jumps.**
+**How high a mob jumps.**
 
 `jump_height = 5,`
 
-**This is how much health a mob has.**
+**How much health a mob has.**
 
 `health = 20,`
 
-**This is the highest velocity a mob can hit a node in any direction before it takes damage.**
+**The highest velocity a mob can hit a node in any direction before it takes damage.**
 
 `hurt_velocity = 7,`
 
-**This is the max velocity the mob can run.**
+**The max velocity the mob can run.**
 
 `max_velocity = 3, `
 
@@ -90,7 +90,7 @@ As you can see you do not need to include the mod name, as it will automatically
 `behavior_change_min = 3,`
 `behavior_change_max = 5,`
 
-**This decides whether the mob will float in water or sink to the bottom.**
+**Whether the mob will float in water or sink to the bottom.**
 
 `float = true,`
 
