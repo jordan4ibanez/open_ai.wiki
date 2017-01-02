@@ -254,123 +254,66 @@ Users can define custom functions that the mob will execute.
 **Here is a basic example of what your mob registration table should look like. This is the sheep.**
 
 ```open_ai.register_mob("sheep",{
-
 	collisionbox = {-0.4, -0.0, -0.4, 0.4, 1.0, 0.4},
-	
 	physical = true,
-	
 	jump_height = 5,
-	
 	health = 20, 
-	
 	hurt_velocity = 7,
-	
 	--mob movement variables
-	
 	max_velocity = 3,
-	
 	acceleration = 3,
-	
 	behavior_change_min = 3, 
-	
 	behavior_change_max = 5, 
-	
 	float = true, 
-	
 	--mob aesthetic variables
-	
 	visual = "mesh",
-	
 	mesh = "sheeptest.b3d",
-	
 	textures = {"sheeptest.png"},
-	
 	animation = {
-	
 		speed_normal = 10,
-		
 		stand_start = 0,
-		
 		stand_end = 60,
-		
 		walk_start = 71,
-		
 		walk_end = 89,
-	
 	},
-	
 	automatic_face_movement_dir = 0,
-	
 	makes_footstep_sound = true, 
-	
 	visual_size = {x=2,y=2},
-	
 	--mob behavior variables
-	
 	follow_item = "default:dry_grass_1",
-	
 	leash       = true,
-	
 	rides_cart  = true,
-	
 	hostile     = false,
-	
 	spawn_node  = "default:dirt_with_grass",
-	
 	--safari ball variables
-	
 	ball_color = "0000ff",
-	
 	--what a mob drops on death
-	
 	drops = "wool:white",
-	
 	--user defined functions
-	
 	on_step = function(self,dtime)
-	
 		print(dtime)
-	
 	end,
-	
 	on_activate = function(self, staticdata, dtime_s)
-	
 		print("activating")
-	
 	end,
-	
 	on_punch = function(self, puncher, time_from_last_punch, tool_capabilities, dir)
-	
 		print("hit")
-	
 	end,
-	
 	on_die = function(self, puncher, time_from_last_punch, tool_capabilities, dir)
-	
 		print("poof")
-	
 	end,
-	
 	on_rightclick = function(self, clicker)
-	
 		print("right clicked")
-	
 	end,
-	
 	--when a mob gets hurt
-	
 	on_hurt = function(self,hp_change)
-	
 		print(hp_change)
-	
 	end,
-	
 	--when a mob jumps
-	
 	on_jump = function(self,dtime)
-	
 		print("user defined jump sheep!")
-	
 	end,
 
 })```
+
+
