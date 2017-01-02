@@ -52,6 +52,9 @@ As you can see you do not need to include the mod name, as it will automatically
 
 `visual_size = {x=2,y=2},`
 
+**This is the color of the safari ball when it is captured.**
+
+`ball_color = "0000ff",`
 
 ***
 
@@ -97,3 +100,34 @@ As you can see you do not need to include the mod name, as it will automatically
 
 `float = true,`
 
+**What a mob drops when it dies**
+
+`drops = "wool:white",`
+
+***
+
+**Third, the behavior variables**
+
+***
+
+**For debug purposes, the mob will pathfind to you if you're in the area if you're holding this item.**
+
+`follow_item = "default:dry_grass_1",`
+
+**If a mob can be leashed.**
+
+`leash       = true,`
+
+**If a mob can ride in a cart.**
+
+`rides_cart  = true,`
+
+**If a mob is hostile.**
+
+`hostile     = false,`
+
+**The node that the mob will spawn on.**
+
+`spawn_node  = "default:dirt_with_grass",`
+
+***
