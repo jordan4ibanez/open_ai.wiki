@@ -131,3 +131,48 @@ As you can see you do not need to include the mod name, as it will automatically
 `spawn_node  = "default:dirt_with_grass",`
 
 ***
+
+# **Riding and Mob Chairs**
+
+***
+
+Mobs that are rideable use special functions for riding and the mob chair. The chair can be a saddle, a sheet, an actual chair. When you create the model, make the mob chair it's own part of the texture map, so that you can reuse the texture with the chair part translucent. (The horse mob for an example) Alternatively the texture of the normal mob can be slightly modified so it looks like it has a sheet on it. Do whatever you think is best!
+
+**The Y eye offset of the player when they ride the mob.**
+`eye_offset = 8,`
+
+**How high the player model is in 3rd person view and to other players when riding the mob.**
+
+`visual_offset = 16.5,`
+
+**The pose the player is in when riding the mob, can be a single frame, as in the example here, or an animation from the [default animation table.](https://github.com/minetest/minetest_game/blob/master/mods/default/player.lua#L23)**
+
+`player_pose = { x=194, y=194, },`
+
+**If the mob can be ridden.**
+
+`rideable    = true,`
+
+**If the mob can be tamed.**
+
+`tameable    = true,`
+
+**The item you right click the mob with to tame.**
+
+`tame_item   = "farming:wheat",`
+
+**How many times, min and max a player has to click to tame the mob with the item. Is randomized for each mob.**
+
+`tame_click_min = 3,`
+
+`tame_click_max = 10,`
+
+**The chair that the player can put on the mob.**
+
+`mob_chair   = "open_ai:saddle",`
+
+**The texture the mob uses once a player puts the mob chair on it.**
+
+`chair_textures = {"equine2-saddle.png"},`
+
+***
