@@ -139,6 +139,7 @@ As you can see you do not need to include the mod name, as it will automatically
 Mobs that are rideable use special functions for riding and the mob chair. The chair can be a saddle, a sheet, an actual chair. When you create the model, make the mob chair it's own part of the texture map, so that you can reuse the texture with the chair part translucent. (The horse mob for an example) Alternatively the texture of the normal mob can be slightly modified so it looks like it has a sheet on it. Do whatever you think is best!
 
 **The Y eye offset of the player when they ride the mob.**
+
 `eye_offset = 8,`
 
 **How high the player model is in 3rd person view and to other players when riding the mob.**
