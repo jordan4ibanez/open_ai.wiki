@@ -57,8 +57,9 @@ As you can see you do not need to include the mod name, as it will automatically
 
 # **Next, let's add some physical variables**
 
-**The collisionbox of the mob, try to center your mob in it as best as you can for the best mob possible!**
+**The collisionbox of the mob, try to center your mob in it as best as you can for the best mob possible! Keep the width equal and negative in the first two, and positive in the last two.**
 
+`collisionbox = {-width,-Y,-width,width,+Y,width},`
 `collisionbox = {-0.4, -0.0, -0.4, 0.4, 1.0, 0.4},
 
 **If a mob collides with the terrain. Setting this to false is useful for ghosts or entities similar.**
@@ -88,6 +89,7 @@ As you can see you do not need to include the mod name, as it will automatically
 **This defines how many seconds must pass before a mob can change states or direction**
 
 `behavior_change_min = 3,`
+
 `behavior_change_max = 5,`
 
 **Whether the mob will float in water or sink to the bottom.**
