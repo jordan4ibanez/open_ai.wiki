@@ -29,16 +29,13 @@ As you can see you do not need to include the mod name, as it will automatically
 `textures = {"creeper.png"},`
 
 **The animation table. You put the key frames of the animations you created for your mob here. For now there is only the walk_start and walk_end. The speed is the speed that the mesh plays at when the mob walks around.**
-
-`animation = {`
-
-	`speed_normal = 10,`
-
-	`walk_start = 71,`
-
-	`walk_end = 89,`
-
-`},`
+```
+animation = {
+	speed_normal = 10,
+	walk_start = 71,
+	walk_end = 89,
+},
+```
 
 **For jump only mobs the animation table will look like this:**
 ```
