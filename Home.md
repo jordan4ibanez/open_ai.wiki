@@ -1,1 +1,1 @@
-Welcome to the open_ai wiki!
+Welcome to the Open AI wiki page. Here you can find all the resources about developing mobs and information about features, mobs, and development ideas.
