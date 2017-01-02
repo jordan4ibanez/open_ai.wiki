@@ -82,6 +82,10 @@ animation = {
 
 `jump_height = 5,`
 
+**If this is set the mob will jump around as it's main method of transportation.**
+
+`jump_only = true`
+
 **How much health a mob has.**
 
 `health = 20,`
