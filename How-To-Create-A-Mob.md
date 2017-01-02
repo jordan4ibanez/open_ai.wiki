@@ -55,3 +55,42 @@ As you can see you do not need to include the mod name, as it will automatically
 
 ***
 
+# **Next, let's add some physical variables**
+
+**This is the collisionbox of the mob, try to center your mob in it as best as you can for the best mob possible!**
+
+`collisionbox = {-0.4, -0.0, -0.4, 0.4, 1.0, 0.4},
+
+**This defines if a mob collides with the terrain. Setting this to false is useful for ghosts or entities similar.**
+
+`physical = true,`
+
+**This is how high a mob jumps.**
+
+`jump_height = 5,`
+
+**This is how much health a mob has.**
+
+`health = 20,`
+
+**This is the highest velocity a mob can hit a node in any direction before it takes damage.**
+
+`hurt_velocity = 7,`
+
+**This is the max velocity the mob can run.**
+
+`max_velocity = 3, `
+
+**This variable defines how fast a mob gets up to speed, slows down, and any matter of movement besides jumping. Keep this around the max_velocity speed for best result**
+
+`acceleration = 3, `
+
+**This defines how many seconds must pass before a mob can change states or direction**
+
+`behavior_change_min = 3,`
+`behavior_change_max = 5,`
+
+**This decides whether the mob will float in water or sink to the bottom.**
+
+`float = true,`
+
