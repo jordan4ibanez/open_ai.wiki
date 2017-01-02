@@ -253,7 +253,8 @@ Users can define custom functions that the mob will execute.
 
 **Here is a basic example of what your mob registration table should look like. This is the sheep.**
 
-```open_ai.register_mob("sheep",{
+```
+open_ai.register_mob("sheep",{
 	collisionbox = {-0.4, -0.0, -0.4, 0.4, 1.0, 0.4},
 	physical = true,
 	jump_height = 5,
