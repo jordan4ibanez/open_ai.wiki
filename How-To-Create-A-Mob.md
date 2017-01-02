@@ -30,7 +30,7 @@ As you can see you do not need to include the mod name, as it will automatically
 
 **This is the animation table. You put the key frames of the animations you created for your mob here. For now there is only the walk_start and walk_end. The speed is the speed that the mesh plays at when the mob walks around.**
 
-`animation = { --the animation keyframes and speed`
+`animation = {`
 
 	`speed_normal = 10,`
 
@@ -40,5 +40,18 @@ As you can see you do not need to include the mod name, as it will automatically
 
 `},`
 
+**This is the direction the mob's mesh faces in. If your mob is facing sideways or backwards, try tweaking this setting in 90 degree intervals.**
+
+`automatic_face_movement_dir = 90,`
+
+**This defines whether or not the mob makes footstep sounds when moving around**
+
+`makes_footstep_sound = true, `
+
+**Defines the scale of the mesh model. X is width, Y is height**
+
+`visual_size = {x=2,y=2},`
+
 
 ***
+
