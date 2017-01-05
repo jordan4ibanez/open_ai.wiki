@@ -26,9 +26,9 @@ There are many ways to go about implementing features and functions into the api
 ***
 
 * Pathfinding should be a class internally stored in each mob.
-* Pathfinding should be utilized to find the shortest distance to the player.
-* If direct line of sight is true then try to stupidly walk directly to the player.
-* When stupidly walking towards the player the mob will have to open a voxel manip around it, to see if the node it is about to walk into is more than a 3 node drop.
+* **(Implemented)** Pathfinding should be utilized to find the shortest distance to the player.
+* **(Implemented)** If direct line of sight is true then try to stupidly walk directly to the player.
+* **(Implemented)** When stupidly walking towards the player the mob will have to open a voxel manip around it, to see if the node it is about to walk into is more than a 3 node drop.
 * The mob should have an api variable which tells it if it can use a ladder to get to the player if in area.
 * If using ladder mobs should climb the ladder and continue the steps above when trying to reach player.
 * If player is completely unreachable, mobs should go back to randomly doing what they do, until player enters node that is reachable 
