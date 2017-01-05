@@ -1,6 +1,17 @@
 There are many ways to go about implementing features and functions into the api, hopefully I will be able to write them down on this page.
+***
 
+**State Based Decision Making**
 
+***
+
+* Each state should set the mob self.state to it's class number
+* State 0 will be standing
+* While jumping it should be 1, while still in air, 1, when landing, back to 0
+* Walking around should be state 2
+* Attacking 3
+* Etc etc etc
+* Make states not conflict or override each other
 
 ***
 
